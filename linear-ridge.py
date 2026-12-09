@@ -36,6 +36,7 @@ plt.ylabel("Salary (thousands of rupees) — Y-axis")
 plt.title("Regression using years of experience and salary")
 plt.grid(True)
 plt.legend()
+plt.savefig("output.png", dpi=300, bbox_inches="tight")
 plt.show()
 
 new_person = [[5]]
