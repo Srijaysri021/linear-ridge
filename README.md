@@ -80,3 +80,7 @@ Aspiring Python & Generative AI Developer
 
 **Learn • Build • Evolve**
 
+## Project Output
+
+![Regression Comparison](output.png)
+
